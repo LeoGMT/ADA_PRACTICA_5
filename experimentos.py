@@ -1,21 +1,3 @@
-"""Experimentos de eficiencia y optimalidad.
-
-Uso (desde la raíz del repositorio):
-
-    python experimentos.py            # corre todo (~5 min)
-    python experimentos.py --rapido   # tamaños reducidos (~30 s)
-
-Genera:
-    resultados/casos_fijos.md        tabla de los casos de prueba (3 versiones + voraz)
-    resultados/<experimento>.csv     tiempos, llamadas y estados por tamaño
-    resultados/graficas/*.png        (con graficas.py)
-
-Métricas:
-    tiempo_s   mejor tiempo de varias repeticiones (perf_counter)
-    llamadas   número de llamadas recursivas (independiente de la máquina)
-    estados    subproblemas guardados (entradas del memo / celdas de la tabla)
-"""
-
 import csv
 import os
 import platform
