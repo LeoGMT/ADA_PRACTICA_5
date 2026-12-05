@@ -1,18 +1,3 @@
-"""Pruebas de correctitud y optimalidad.
-
-Ejecutar desde la raíz del repositorio:
-
-    python -m unittest discover -s pruebas -v
-    # o bien:  python -m pytest pruebas -v
-
-Qué se verifica:
-1. Las tres versiones dan el óptimo esperado en los casos fijos (casos.py).
-2. La solución reconstruida es VÁLIDA (cabe en la mochila / suma el monto /
-   es subsecuencia o subcadena de ambas cadenas) y su valor coincide.
-3. En cientos de entradas aleatorias pequeñas, las tres versiones coinciden
-   con una búsqueda exhaustiva (fuerza bruta) -> prueba de optimalidad.
-"""
-
 import os
 import random
 import sys
