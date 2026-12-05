@@ -1,20 +1,3 @@
-"""Problema del cambio (mínimo número de monedas).
-
-Dado un conjunto de denominaciones (con cantidad ilimitada de cada una) y un
-monto A, encontrar el menor número de monedas que suman exactamente A.
-Si no es posible formar A se devuelve ``None``.
-
-Recurrencia:
-
-    C(0) = 0
-    C(a) = 1 + min{ C(a - m) : m en monedas, m <= a }     (inf si no hay opción)
-
-Complejidades (k = número de denominaciones):
-    ingenua      O(k^(A/m_min)) tiempo (exponencial en el monto)
-    memoización  O(k·A) tiempo,  O(A) memoria
-    tabulación   O(k·A) tiempo,  O(A) memoria
-"""
-
 from resultado import Resultado
 
 INF = float("inf")
