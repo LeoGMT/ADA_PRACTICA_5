@@ -1,20 +1,3 @@
-"""Problema de la mochila 0/1.
-
-Dados n objetos con peso p[i] y valor v[i] y una capacidad W, elegir un
-subconjunto de objetos cuyo peso total no exceda W y cuyo valor sea máximo.
-
-Recurrencia (objetos i..n-1 y capacidad c):
-
-    K(i, c) = 0                                        si i = n o c = 0
-    K(i, c) = K(i+1, c)                                si p[i] > c
-    K(i, c) = max( K(i+1, c), v[i] + K(i+1, c - p[i]) )  en otro caso
-
-Complejidades:
-    ingenua      O(2^n) tiempo,      O(n) pila
-    memoización  O(n·W) tiempo,      O(n·W) memoria (solo estados alcanzados)
-    tabulación   O(n·W) tiempo,      O(n·W) memoria (todas las celdas)
-"""
-
 from resultado import Resultado
 
 
