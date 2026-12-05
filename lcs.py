@@ -1,31 +1,3 @@
-"""Subsecuencia común más larga (LCSq) y subcadena común más larga (LCS).
-
-* Subsecuencia: caracteres en el mismo orden pero NO necesariamente contiguos.
-  "ABCBDAB" y "BDCABA" -> "BCBA" o "BDAB" (longitud 4).
-* Subcadena: caracteres contiguos.
-  "ABABC" y "BABCA" -> "BABC" (longitud 4).
-
-Recurrencia LCSq (sufijos X[i:], Y[j:]):
-
-    L(i, j) = 0                               si i = m o j = n
-    L(i, j) = 1 + L(i+1, j+1)                 si X[i] = Y[j]
-    L(i, j) = max( L(i+1, j), L(i, j+1) )     en otro caso
-
-Recurrencia LCS (prefijos X[:i], Y[:j]; k = longitud de la racha actual):
-
-    S(i, j, k) = k                                           si i = 0 o j = 0
-    S(i, j, k) = max( k, S(i-1, j-1, k+1) si X[i-1] = Y[j-1],
-                      S(i-1, j, 0), S(i, j-1, 0) )
-
-    En tabulación basta con  T[i][j] = T[i-1][j-1] + 1  si coinciden, 0 si no,
-    y la respuesta es el máximo de toda la tabla.
-
-Complejidades (m = |X|, n = |Y|):
-    LCSq ingenua      O(2^(m+n))        LCS ingenua      O(3^(m+n))
-    LCSq memoización  O(m·n)            LCS memoización  O(m·n·min(m,n)) peor caso
-    LCSq tabulación   O(m·n)            LCS tabulación   O(m·n)
-"""
-
 from resultado import Resultado
 
 
